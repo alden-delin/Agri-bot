@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+openai
+requests
+beautifulsoup4
+python-multipart
+lxml
+httpx
