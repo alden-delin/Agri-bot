@@ -1,0 +1,48 @@
+name: agrobot_app
+description: "AgroBot - Agriculture Assistant Mobile App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.8
+  
+  # HTTP & API
+  http: ^1.2.0
+  
+  # Local Storage
+  shared_preferences: ^2.2.0
+  
+  # Location Services
+  geolocator: ^11.0.0
+  permission_handler: ^11.0.0
+  
+  # Audio Recording & Playback
+  record: ^5.0.4
+  just_audio: ^0.9.36
+  path_provider: ^2.1.0
+  
+  # Utilities
+  uuid: ^4.3.0
+  intl: ^0.19.0
+  
+  # State Management & UI Enhancement
+  provider: ^6.1.1
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
